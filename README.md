@@ -6,6 +6,8 @@ a helper module, or a plain bind.
 
 Shell engine plus a WebUI. No app to install.
 
+If DuckAds works well on your phone, a ⭐ star on this repo helps other people find it. Telling a friend helps too. Thank you!
+
 ## Install
 
 Flash the zip from KernelSU, KernelSU Next, SukiSU, APatch, Magisk or MMRL. Reboot, open the
